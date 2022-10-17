@@ -2,22 +2,22 @@
 
 |Project|Static Analysis|Coding Standards|Unit Tests|
 | ----- | ----- | ----- | ----- |
-| schemadotorg | | | |
-| address | | | |
-| auto_entitylabel | | | |
-| ckeditor | | | |
-| field_group | | | |
-| focal_point | | | |
-| inline_entity_form | | | |
-| jsonapi_extras | | | |
-| metatag | | | |
-| next | | | |
+| schemadotorg | ![Static Analysis](https://github.com/Drupal-10-Compatibility/schemadotorg/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/schemadotorg/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/schemadotorg/actions/workflows/unit_tests.yml/badge.svg) |
+| address | ![Static Analysis](https://github.com/Drupal-10-Compatibility/address/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/address/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/address/actions/workflows/unit_tests.yml/badge.svg) |
+| auto_entitylabel | ![Static Analysis](https://github.com/Drupal-10-Compatibility/auto_entitylabel/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/auto_entitylabel/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/auto_entitylabel/actions/workflows/unit_tests.yml/badge.svg) |
+| ckeditor | ![Static Analysis](https://github.com/Drupal-10-Compatibility/ckeditor/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/ckeditor/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/ckeditor/actions/workflows/unit_tests.yml/badge.svg) |
+| field_group | ![Static Analysis](https://github.com/Drupal-10-Compatibility/field_group/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/field_group/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/field_group/actions/workflows/unit_tests.yml/badge.svg) |
+| focal_point | ![Static Analysis](https://github.com/Drupal-10-Compatibility/focal_point/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/focal_point/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/focal_point/actions/workflows/unit_tests.yml/badge.svg) |
+| inline_entity_form | ![Static Analysis](https://github.com/Drupal-10-Compatibility/inline_entity_form/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/inline_entity_form/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/inline_entity_form/actions/workflows/unit_tests.yml/badge.svg) |
+| jsonapi_extras | ![Static Analysis](https://github.com/Drupal-10-Compatibility/jsonapi_extras/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/jsonapi_extras/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/jsonapi_extras/actions/workflows/unit_tests.yml/badge.svg) |
+| metatag | ![Static Analysis](https://github.com/Drupal-10-Compatibility/metatag/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/metatag/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/metatag/actions/workflows/unit_tests.yml/badge.svg) |
+| next | ![Static Analysis](https://github.com/Drupal-10-Compatibility/next/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/next/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/next/actions/workflows/unit_tests.yml/badge.svg) |
 | paragraphs | ![Static Analysis](https://github.com/Drupal-10-Compatibility/paragraphs/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/paragraphs/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/paragraphs/actions/workflows/unit_tests.yml/badge.svg) |
-| rdf | | | |
-| scheduler | | | |
-| simple_sitemap | | | |
-| token | | | |
-| devel_generate | | | |
-| smart_date | | | |
-| office_hours | | | |
+| rdf | ![Static Analysis](https://github.com/Drupal-10-Compatibility/rdf/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/rdf/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/rdf/actions/workflows/unit_tests.yml/badge.svg) |
+| scheduler | ![Static Analysis](https://github.com/Drupal-10-Compatibility/scheduler/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/scheduler/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/scheduler/actions/workflows/unit_tests.yml/badge.svg) |
+| simple_sitemap | ![Static Analysis](https://github.com/Drupal-10-Compatibility/simple_sitemap/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/simple_sitemap/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/simple_sitemap/actions/workflows/unit_tests.yml/badge.svg) |
+| token | ![Static Analysis](https://github.com/Drupal-10-Compatibility/token/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/token/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/token/actions/workflows/unit_tests.yml/badge.svg) |
+| devel_generate | ![Static Analysis](https://github.com/Drupal-10-Compatibility/devel_generate/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/devel_generate/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/devel_generate/actions/workflows/unit_tests.yml/badge.svg) |
+| smart_date | ![Static Analysis](https://github.com/Drupal-10-Compatibility/smart_date/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/smart_date/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/smart_date/actions/workflows/unit_tests.yml/badge.svg) |
+| office_hours | ![Static Analysis](https://github.com/Drupal-10-Compatibility/office_hours/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/office_hours/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/office_hours/actions/workflows/unit_tests.yml/badge.svg) |
 
