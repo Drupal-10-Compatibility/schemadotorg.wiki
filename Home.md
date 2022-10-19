@@ -27,12 +27,14 @@
 |Project|Static Analysis|Coding Standards|Unit Tests|Notes|
 | ----- | ----- | ----- | ----- | ----- |
 | block_field | | | | |
+| commerce | | | | |
 | [consumers](https://github.com/Drupal-10-Compatibility/consumers) | ![Static Analysis](https://github.com/Drupal-10-Compatibility/consumers/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/consumers/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/consumers/actions/workflows/unit_tests.yml/badge.svg) | GTG |
 | [crop](https://github.com/Drupal-10-Compatibility/crop) | ![Static Analysis](https://github.com/Drupal-10-Compatibility/crop/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/crop/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/crop/actions/workflows/unit_tests.yml/badge.svg) | GTG |
 | [ctools](https://github.com/Drupal-10-Compatibility/ctools) | ![Static Analysis](https://github.com/Drupal-10-Compatibility/ctools/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/ctools/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/ctools/actions/workflows/unit_tests.yml/badge.svg) | GTG |
 | [decoupled_router](https://github.com/Drupal-10-Compatibility/decoupled_router) | ![Static Analysis](https://github.com/Drupal-10-Compatibility/decoupled_router/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/decoupled_router/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/decoupled_router/actions/workflows/unit_tests.yml/badge.svg) | |
 | diff | | | | |
 | embed | | | | |
+| entity | | | | |
 | [entity_browser](https://github.com/Drupal-10-Compatibility/entity_browser) | ![Static Analysis](https://github.com/Drupal-10-Compatibility/entity_browser/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/entity_browser/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/entity_browser/actions/workflows/unit_tests.yml/badge.svg) | |
 | [entity_reference_revisions](https://github.com/Drupal-10-Compatibility/entity_reference_revisions) | ![Static Analysis](https://github.com/Drupal-10-Compatibility/entity_reference_revisions/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/entity_reference_revisions/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/entity_reference_revisions/actions/workflows/unit_tests.yml/badge.svg) | |
 | entity_usage | | | | |
@@ -40,9 +42,11 @@
 | jquery_ui | | | | |
 | jquery_ui_draggable | | | | |
 | [pathauto](https://github.com/Drupal-10-Compatibility/pathauto) | ![Static Analysis](https://github.com/Drupal-10-Compatibility/pathauto/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/pathauto/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/pathauto/actions/workflows/unit_tests.yml/badge.svg) | Issue patched, [MR outstanding](https://www.drupal.org/project/pathauto/issues/3316291) |
+| profile | | | | |
 | replicate | | | | |
 | search_api | | | | |
 | [simple_oauth](https://github.com/Drupal-10-Compatibility/simple_oauth) | ![Static Analysis](https://github.com/Drupal-10-Compatibility/simple_oauth/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/simple_oauth/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/simple_oauth/actions/workflows/unit_tests.yml/badge.svg) | |
+| state_machine | | | | |
 | [subrequests](https://github.com/Drupal-10-Compatibility/subrequests) | ![Static Analysis](https://github.com/Drupal-10-Compatibility/subrequests/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/subrequests/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/subrequests/actions/workflows/unit_tests.yml/badge.svg) | |
 
 ## Unit Testing Dependencies
