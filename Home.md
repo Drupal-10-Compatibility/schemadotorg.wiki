@@ -43,6 +43,7 @@
 | jquery_ui_draggable | | | | |
 | [pathauto](https://github.com/Drupal-10-Compatibility/pathauto) | ![Static Analysis](https://github.com/Drupal-10-Compatibility/pathauto/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/pathauto/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/pathauto/actions/workflows/unit_tests.yml/badge.svg) | Issue patched, [MR outstanding](https://www.drupal.org/project/pathauto/issues/3316291) |
 | profile | | | | |
+| redirect | | | | |
 | replicate | | | | |
 | search_api | | | | |
 | [simple_oauth](https://github.com/Drupal-10-Compatibility/simple_oauth) | ![Static Analysis](https://github.com/Drupal-10-Compatibility/simple_oauth/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/simple_oauth/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/simple_oauth/actions/workflows/unit_tests.yml/badge.svg) | |
