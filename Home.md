@@ -37,7 +37,6 @@
 | entity | | | | |
 | [entity_browser](https://github.com/Drupal-10-Compatibility/entity_browser) | ![Static Analysis](https://github.com/Drupal-10-Compatibility/entity_browser/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/entity_browser/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/entity_browser/actions/workflows/unit_tests.yml/badge.svg) | |
 | entity_embed | | | | |
-
 | [entity_reference_revisions](https://github.com/Drupal-10-Compatibility/entity_reference_revisions) | ![Static Analysis](https://github.com/Drupal-10-Compatibility/entity_reference_revisions/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/entity_reference_revisions/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/entity_reference_revisions/actions/workflows/unit_tests.yml/badge.svg) | |
 | entity_usage | | | | |
 | entityqueue | | | | |
