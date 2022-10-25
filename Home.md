@@ -26,7 +26,7 @@
 
 |Project|Static Analysis|Coding Standards|Unit Tests|Notes|
 | ----- | ----- | ----- | ----- | ----- |
-| block_field | | | | |
+| [block_field](https://github.com/Drupal-10-Compatibility/block_field) | ![Static Analysis](https://github.com/Drupal-10-Compatibility/block_field/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/block_field/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/block_field/actions/workflows/unit_tests.yml/badge.svg) | |
 | commerce | | | | |
 | [consumers](https://github.com/Drupal-10-Compatibility/consumers) | ![Static Analysis](https://github.com/Drupal-10-Compatibility/consumers/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/consumers/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/consumers/actions/workflows/unit_tests.yml/badge.svg) | GTG |
 | [crop](https://github.com/Drupal-10-Compatibility/crop) | ![Static Analysis](https://github.com/Drupal-10-Compatibility/crop/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/crop/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/crop/actions/workflows/unit_tests.yml/badge.svg) | GTG |
