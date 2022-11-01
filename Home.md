@@ -48,7 +48,7 @@
 | replicate | | | | |
 | search_api | | | | |
 | [simple_oauth](https://github.com/Drupal-10-Compatibility/simple_oauth) | ![Static Analysis](https://github.com/Drupal-10-Compatibility/simple_oauth/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/simple_oauth/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/simple_oauth/actions/workflows/unit_tests.yml/badge.svg) | Issue patched, [MR outstanding](https://www.drupal.org/project/simple_oauth/issues/3317444)|
-| state_machine | | | | |
+| [state_machine](https://github.com/Drupal-10-Compatibility/state_machine) | ![Static Analysis](https://github.com/Drupal-10-Compatibility/state_machine/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/state_machine/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/state_machine/actions/workflows/unit_tests.yml/badge.svg) | |
 | [subrequests](https://github.com/Drupal-10-Compatibility/subrequests) | ![Static Analysis](https://github.com/Drupal-10-Compatibility/subrequests/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/subrequests/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/subrequests/actions/workflows/unit_tests.yml/badge.svg) | |
 
 ## Unit Testing Dependencies
