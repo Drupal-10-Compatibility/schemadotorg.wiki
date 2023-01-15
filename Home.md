@@ -26,6 +26,7 @@
 
 |Project|Static Analysis|Coding Standards|Unit Tests|Notes|
 | ----- | ----- | ----- | ----- | ----- |
+| allowed_formats | | | | |
 | [block_field](https://github.com/Drupal-10-Compatibility/block_field) | ![Static Analysis](https://github.com/Drupal-10-Compatibility/block_field/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/block_field/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/block_field/actions/workflows/unit_tests.yml/badge.svg) | GTG |
 | commerce | | | | |
 | [consumers](https://github.com/Drupal-10-Compatibility/consumers) | ![Static Analysis](https://github.com/Drupal-10-Compatibility/consumers/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/consumers/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/consumers/actions/workflows/unit_tests.yml/badge.svg) | GTG |
@@ -42,8 +43,10 @@
 | [entityqueue](https://github.com/Drupal-10-Compatibility/entityqueue) | ![Static Analysis](https://github.com/Drupal-10-Compatibility/entityqueue/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/entityqueue/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/entityqueue/actions/workflows/unit_tests.yml/badge.svg) | GTG |
 | jquery_ui | | | | |
 | jquery_ui_draggable | | | | |
+| layout_paragraphs | | | | |
 | [pathauto](https://github.com/Drupal-10-Compatibility/pathauto) | ![Static Analysis](https://github.com/Drupal-10-Compatibility/pathauto/actions/workflows/static_analysis.yml/badge.svg) | ![Coding Standards](https://github.com/Drupal-10-Compatibility/pathauto/actions/workflows/coding_standards.yml/badge.svg) | ![Unit Tests](https://github.com/Drupal-10-Compatibility/pathauto/actions/workflows/unit_tests.yml/badge.svg) | Issue patched, [MR outstanding](https://www.drupal.org/project/pathauto/issues/3316291) |
 | profile | | | | |
+| range | | | | |
 | redirect | | | | |
 | replicate | | | | |
 | search_api | | | | |
